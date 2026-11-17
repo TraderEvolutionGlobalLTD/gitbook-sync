@@ -24,14 +24,15 @@ The Order entry screen enables users to send orders. The Order entry button <img
 
 **Order type:**
 
-Order type defines the type of the order – Market, Limit, Stop, Stop limit, Trailing stop, OCO:
+Order type defines the type of the order – Market, Limit, Stop, Stop limit, Trailing stop, OCO, Care:
 
 1. Market order guarantees execution at a market price.
 2. Limit order is placed with a brokerage to buy or sell a set number of shares at a specified price or better.
-3. Stop order is placed to buy or sell a security when its price surpasses a particular point, thus ensuring a greater probability of achieving a predetermined entry or exit price, limiting the investor's loss or locking in his or her profit. The <img src="../../../.gitbook/assets/image (671).png" alt="" data-size="line"> icon informs a user that additional Limit price is available if the checkbox 'Use stop limit instead of stop' is active in the Settings;&#x20;
+3. Stop order is placed to buy or sell a security when its price surpasses a particular point, thus ensuring a greater probability of achieving a predetermined entry or exit price, limiting the investor's loss or locking in his or her profit. The <img src="../../../.gitbook/assets/image (671).png" alt="" data-size="line"> icon informs a user that additional Limit price is available if the checkbox 'Use stop limit instead of stop' is active in the Settings.
 4. Stop limit order will be executed at a specified price (or better) after a given stop price has been reached. Once the stop price is reached, the stop-limit order becomes a limit order to buy (or sell) at the limit price or better.
 5. "Sell" trailing stop order sets the stop price at a fixed amount below the market price on the trailing offset. As the market price rises, the stop price rises by the trail amount, but if the stock price falls, the stop loss price doesn't change, and a market order is submitted when the stop price is hit. "Buy" trailing stop orders are the mirror image of sell trailing stop orders.
 6. OCO order is a combined order, where the execution of one automatically cancels the other, allowing to define both a profit-taking target and a protection against loss within a single order. OCO is available only when Stop/Stop Limit and Limit orders are allowed for the selected account and symbol. If Cash mode is selected, the order submission is disabled. By default, the Limit price uses the current Ask for Buy or the current Bid for Sell (otherwise the minimum tick), while the Stop price follows standard Stop price logic.
+7. Care order is a type of Limit order that lets you send an additional comment to the broker. The Care type is available in the Order type list only if Care orders are allowed for your account and for the instrument.
 
 **Validity:**
 
@@ -44,6 +45,7 @@ Order type defines the type of the order – Market, Limit, Stop, Stop limit, Tr
 5. GTD (Good till date) allows input date until which the order will be cancelled if not executed.
 
 * Overnight execution - if active, the order will be eligible to be placed during overnight market hours. More details can be found [here](https://guide.traderevolution.com/project/traderevolution-for-mobile/phones/overnight-trading).
+* Comment - a text field for additional details or instructions for the broker. The field is shown at the bottom of the Order entry screen only if the _Care_ order type is selected and comments are enabled for the instrument. Max length is 128 characters.
 * SL/TP price – allows to set Stop loss and Take profit prices.
 
 <figure><img src="../../../.gitbook/assets/image (1751).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -105,6 +107,7 @@ Swiping down the "Margin" shade located under the Order entry menu header opens 
 * Swap sell – swap value for overnight short positions.
 * Free commission – remaining free commission allowance for the account.
 * Total fee – total expected commission for the order.
+* Care order – commission for placing a Care order.
 
 ***
 
