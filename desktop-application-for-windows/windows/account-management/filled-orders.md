@@ -26,6 +26,8 @@ The following columns are available in the panel:
 * Time – time when the operation was executed.
 * Date – date when the operation was executed.
 * Login – login of the user.
+* Principal – principal value of the order for Fixed income instruments.
+* Accrued interest – accrued interest value of the order for Fixed income instruments.
 * Bought
 
 \- In case of Forex:

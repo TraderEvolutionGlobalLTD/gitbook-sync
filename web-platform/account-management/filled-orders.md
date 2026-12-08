@@ -21,6 +21,8 @@ The following columns are available in the panel:
 * Net P/L – profit/losses for the symbol including commission;
 * Date/Time – date and time when the operation was executed;
 * Login – login of the user;
+* Principal – principal value of the order for Fixed income instruments.
+* Accrued interest – accrued interest value of the order for Fixed income instruments;
 * Bought – in case of Forex: if Side = Buy, then this column shows the value of Price \* Lot size \* Qty. in base currency; if Side = Sell, then this column shows the value of Price \* Lot size \* Qty. in quoting currency. In other cases: if Side = Buy, then this column shows the value of Qty. \* Lot size – amount of bought assets (contracts, equities); if Side = Sell, then this column shows the value of Price \* Lot size \* Qty. in quoting currency;
 * Sold – in case of Forex: if Side = Sell, then this column shows the value of Price \* Lot size \* Qty. in base currency; if Side = Buy, then this column shows the value of Price \* Lot size \* Qty. in quoting currency. In other cases: if Side = Buy, then this column shows the value of Price \* Lot size \* Qty. in quoting currency; if Side = Sell, then this column shows the value of Qty. \* Lot size – amount of sold assets (contracts, equities);
 * Rebates – shows amount of money that was returned/paid for filling this order which added/removed liquidity;

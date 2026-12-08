@@ -82,14 +82,16 @@ Swiping down the "Margin" shade located under the Order entry menu header opens 
   Impact on margin = After trade margin – Margin available + Total fee;
 * After trade margin – shows the value of Margin available after the order is filled. Calculated as: After trade margin = Margin available + Impact on margin - Total fee;
 * After trade funds – shows value of Available funds remaining after filling the order. Calculated as: After trade funds = Available funds + Impact on funds - Total fee;
-* Blocked for stocks – amount reserved from the balance for pre-paid stock margin type instruments.
+* Blocked for stocks – amount reserved from the balance for pre-paid stock margin type instruments;
 * Spread initial loss – estimated initial loss on the spread:\
   `(Ask - Bid) * Tick cost * Qty`
 * P/L per Tick – displays potential profit/loss per tick:
   * For Futures, Options, Spreadbet: `Tick cost * Qty`
   * For other instruments (except Index): `Tick size * Lot size * Qty * Cross-price`
   * No data for Index instruments.
-* Allow short positions – indicates whether short selling is allowed for the instrument.
+* Allow short positions – indicates whether short selling is allowed for the instrument;
+* Principal - principal value for the Fixed income instruments orders;
+* Accrued interest – accrued interest value for the Fixed income instruments orders.
 
 ***
 

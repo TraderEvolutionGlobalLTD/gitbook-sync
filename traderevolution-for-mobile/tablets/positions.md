@@ -26,6 +26,9 @@ In order to get full information about a symbol, tap a symbol's name.
     Position exposure = Price \* Quantity \* (Tick cost/Tick size) \* Cross price (quoting CCY > account currency) – calculation for Futures
 
     In all cases Cross price (quoting CCY > account currency) is a current cross price.
+* Accrued interest - interest accrued on position. Note that the value is rounded to account currency accuracy;
+* Open accrued interest - current accrued interest of position for a Fixed income instrument. \
+  The value is calculated as: Open accrued interest = Position qty \* Accrued interest per lot \* Cross price;
 *   Exercise – sends an exercise request for the Option position. Available for single positions opened for Options with Exercise style=American, inactive for multiple selected positions.&#x20;
 
     After clicking this menu item, the Position exercise request confirmation dialog box is displayed. Clicking the "Exercise" button in the confirmation box, creates a request for the Option exercise, which switches the position to Pending exercise status and prevents performing the following operations for the position: **Modify position, Close position, Close all.**

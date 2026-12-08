@@ -140,7 +140,9 @@ P/L per Tick - no information for Index;
 * Allow short positions – shows whether short positions opening is allowed for the symbol;&#x20;
 * Est. available cash - displays the calculated cash balance after placing an order, calculated as: \
   Est. available cash _= Available Cash + OE Order Value + Order fees._\
-  Note that the value can be negative and is shown in red or green depending on the balance.
+  Note that the value can be negative and is shown in red or green depending on the balance;
+* Principal - principal value for the Fixed income instruments orders;
+* Accrued interest – accrued interest value for the Fixed income instruments orders.
 
 **Fees** part shows commission for a trade. The fees shown depend on the Commission plan settings of the User:
 

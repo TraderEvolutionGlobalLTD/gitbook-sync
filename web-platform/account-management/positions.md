@@ -26,7 +26,8 @@ The following columns are available in the panel:
 * P/L, offset – profit/losses in ticks;
 * Net P/L – profit/loss for a position excluding fee:
 
-&#x20;       Net P/L = Gross P/L - Fee - Swaps
+&#x20;       Net P/L = Gross P/L - Fee - Swaps\
+&#x20;       For Fixed income instruments: Net P/L = Gross P/L - Fee + Swaps + Open accrued interest -                  Accrued interest;  &#x20;
 
 * Position exposure – exposure of a position, in the account currency. Calculated on base of an open price:
 
@@ -34,8 +35,12 @@ The following columns are available in the panel:
 
 &#x20;       Position exposure = Price \* Quantity \* (Tick cost/Tick size) \* Cross price (quoting CCY > account currency) – calculation for Futures
 
+Position exposure = Qty \* Lot size \* Open price \* (Face value/100) \* Cross price + Accrued interest + Fee - calculation for Fixed income instruments
+
 &#x20;       In all cases Cross price (quoting CCY > account currency) is a current cross price.
 
+* Open accrued interest - current accrued interest position for a Fixed income instrument. \
+  The value is calculated as: Open accrued interest = Position qty \* Accrued interest per lot \* Cross price;
 * Net P/L % – displays the percentage of Net P/L relative to the Position exposure calculated in the following way:
 
 Net P/L % = (Net P/L / Position exposure) \* 100%

@@ -39,6 +39,8 @@ Additional columns for Filled orders section:
 
 * Trade ID – unique number of the trade.
 * Exposure – quantity recalculated in account currency.
+* Principal – principal value of the order for Fixed income instruments.
+* Accrued interest – accrued interest value of the order for Fixed income instruments.
 * Fee – shows commission connected with the trade.
 * Gross P/L – total profit/loss of the trade.
 * Bought – if Side = Buy, then this column shows the value of Price \* Lot size \* Qty in base currency; if Side = Sell, then this column shows the value of Price \* Lot size \* Qty in quoting currency.
